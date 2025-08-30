@@ -1,0 +1,422 @@
+Microsoft Windows [Version 10.0.26100.5074]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Eddielyn>cd downloads
+
+C:\Users\Eddielyn\Downloads>mkdir "LARDIZABAL_D.M_OS-LQ1"
+
+C:\Users\Eddielyn\Downloads>cd LARDIZABAL_D.M_OS-LQ1
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>mkdir "src" "common" "installer" "cache" "user"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>cd src
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\src>mkdir a\b\c\d\e\f\g
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\src>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>cd common
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\common>mkdir h\i\j\k\l\m
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\common>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>cd installer
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\installer>mkdir "installer_folder"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\installer>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>cd cache
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\cache>mkdir "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" "k" "l" "m" "n" "o" "p" "q" "r" "s" "t"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\cache>mkdir "u" "v" "w" "x"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\cache>mkdir "y" "z"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\cache>mkdir "1" "2" "3" "4" "5" "6" "7" "8
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\cache>mkdir "9" "10"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\cache>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>cd user
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>mkdir "user_jerico" "user_eliza" "user_juan"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_jerico
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>mkdir "user_profile" "user_settings" "user_preferences"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd user_settings
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd user_profile
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile>mkdir "jerico estabillo"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd user_settings
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>mkdir "OSversion" "AppVersion"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>robocopy user_jerico\user_profile user_eliza\user_profile /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:23:00 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_profile\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_eliza\user_profile\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+2025/08/29 19:23:00 ERROR 3 (0x00000003) Accessing Source Directory C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_profile\
+The system cannot find the path specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>robocopy user_jerico\user_settings user_eliza\settings /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:23:22 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_settings\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_eliza\settings\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+2025/08/29 19:23:22 ERROR 3 (0x00000003) Accessing Source Directory C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_settings\
+The system cannot find the path specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>robocopy user_jerico\user_preferences user_eliza\preferences /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:25:05 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_preferences\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_eliza\preferences\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+2025/08/29 19:25:05 ERROR 3 (0x00000003) Accessing Source Directory C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_preferences\
+The system cannot find the path specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>xcopy user_jerico\user_preferences user_eliza\preferences /E /l/ H
+Invalid number of parameters
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>xcopy user_jerico\user_preferences user_eliza\preferences /E /I/ H
+Invalid number of parameters
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>robocopy user_jerico\user_profile user_eliza\user_profile /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:26:55 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_profile\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_eliza\user_profile\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+2025/08/29 19:26:55 ERROR 3 (0x00000003) Accessing Source Directory C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_jerico\user_profile\
+The system cannot find the path specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>robocopy user_jerico\user_profile user_eliza\user_profile /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:27:40 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza\user_profile\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile\
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile\jerico estabillo\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         2         0         0         0         0
+   Files :         0         0         0         0         0         0
+   Bytes :         0         0         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, 29 August 2025 7:27:41 pm
+
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>robocopy user_jerico\user_settings user_eliza\user_settings /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:28:19 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza\user_settings\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\AppVersion\
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\OSversion\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         3         3         0         0         0         0
+   Files :         0         0         0         0         0         0
+   Bytes :         0         0         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, 29 August 2025 7:28:19 pm
+
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>robocopy user_jerico\user_preferences user_eliza\user_preferences /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:28:40 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_preferences\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza\user_preferences\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_preferences\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         1         1         0         0         0         0
+   Files :         0         0         0         0         0         0
+   Bytes :         0         0         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, 29 August 2025 7:28:41 pm
+
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_eliza
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>ren user_eliza\user_profile "Eliza Taylor"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>robocopy user_jerico\user_profile user_juan\user_profile /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:30:50 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan\user_profile\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile\
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_profile\jerico estabillo\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         2         0         0         0         0
+   Files :         0         0         0         0         0         0
+   Bytes :         0         0         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, 29 August 2025 7:30:50 pm
+
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>robocopy user_jerico\user_settings user_juan\user_settings /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:31:06 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan\user_settings\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\AppVersion\
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\OSversion\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         3         3         0         0         0         0
+   Files :         0         0         0         0         0         0
+   Bytes :         0         0         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, 29 August 2025 7:31:06 pm
+
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>robocopy user_jerico\user_preferences user_juan\user_preferences /E
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Friday, 29 August 2025 7:31:28 pm
+   Source : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_preferences\
+     Dest : C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan\user_preferences\
+
+    Files : *.*
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          0    C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_preferences\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         1         1         0         0         0         0
+   Files :         0         0         0         0         0         0
+   Bytes :         0         0         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Friday, 29 August 2025 7:31:28 pm
+
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>ren user_juan\user_profile "Juan Pablo"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_jerico
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>mkdir sampleApp_v2 sampleAppv3 sampleApp_V5
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd user_settings
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>cd AppVersion
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\AppVersion>mkdir sampleApp_v2 sampleAppv3 sampleApp_V5
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings\AppVersion>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>move user_jerico\user_settings\AppVersion\sampleApp_vcd..
+The system cannot find the file specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>move user_jerico\user_settings\AppVersion\sampleApp_v3 user_eliza\user_settings\AppVersion
+The system cannot find the file specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>move "user_jerico\user_settings\AppVersion\sampleApp_v3" "user_eliza\user_settings\AppVersion"
+The system cannot find the file specified.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>move "user_jerico\user_settings\AppVersion\sampleAppv3" "user_eliza\user_settings\AppVersion"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>move "user_jerico\user_settings\AppVersion\sampleApp_v5" "user_eliza\user_settings\AppVersion"
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_eliza
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza>cd "user_settings"
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza\user_settings>rmdir OSVersion
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza\user_settings>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_jerico
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd user_settings
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>rmdir OSVersion
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico\user_settings>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_juan
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan>cd user_settings
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan\user_settings>rmdir OSVersion
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan\user_settings>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan>ren user_preferences mode
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_juan>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_jerico
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>ren user_preferences mode
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_jerico>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd user_eliza
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza>ren user_preferences mode
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user\user_eliza>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\user>cd..
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>move user\user_eliza\mode installer\installer_folder
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>move user\user_jerico\mode installer\installer_folder
+Overwrite C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\installer\installer_folder\mode? (Yes/No/All): no
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>move user\user_juan\mode installer\installer_folder
+Overwrite C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1\installer\installer_folder\mode? (Yes/No/All): no
+        1 dir(s) moved.
+
+C:\Users\Eddielyn\Downloads\LARDIZABAL_D.M_OS-LQ1>
